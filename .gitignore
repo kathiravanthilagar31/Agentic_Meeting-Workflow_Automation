@@ -1,0 +1,10 @@
+__pycache__/
+Data/
+research/
+src/__pycache__/
+.dockerignore
+.env
+credentials.json
+docker.env
+Dockerfile
+token.json
